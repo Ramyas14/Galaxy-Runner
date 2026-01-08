@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  background-image:url("images.avif");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  border: 2px solid white;
+  background: linear-gradient(to bottom, #000022, #000000);
+  display:block;
+  margin: 0 auto;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  background-color: blanchedalmond;
+}
